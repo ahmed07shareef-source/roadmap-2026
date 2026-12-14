@@ -1,0 +1,1 @@
+- Dec 14: Stock problem, loop used i > 0 and skipped index 0. Rule: test with a 2-element array and check the loop covers index 0.
