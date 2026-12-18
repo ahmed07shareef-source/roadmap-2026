@@ -6,7 +6,7 @@
 // Edge cases: single element -> 0, prices only go down -> 0
 // Mistake: used i > 0 and skipped index 0. Must be i >= 0.
 
-public class BestTimeToBuyAndSellStocks {
+public class BestTimeToBuyAndSellStock {
 
     public int maxProfit(int[] prices) {
         int n = prices.length;
@@ -27,7 +27,7 @@ public class BestTimeToBuyAndSellStocks {
     }
 
     public static void main(String[] args) {
-        BestTimeToBuyAndSellStocks sol = new BestTimeToBuyAndSellStocks();
+        BestTimeToBuyAndSellStock sol = new BestTimeToBuyAndSellStock();
         System.out.println(sol.maxProfit(new int[]{7, 1, 5, 3, 6, 4}));  // 5
         System.out.println(sol.maxProfit(new int[]{7, 6, 4, 3, 1}));     // 0
         System.out.println(sol.maxProfit(new int[]{1, 5}));              // 4
